@@ -1,0 +1,82 @@
+.volunteer-info {
+    background-color: #f9f9f9;
+    padding: 3rem 5vw; /* vertical and responsive horizontal padding */
+    width: 100%; /* make it full width */
+    border-radius: 0; /* remove rounded corners if edge-to-edge */
+    font-family: 'Poppins', sans-serif;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  }
+  
+  .volunteer-info h2 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 600;
+  }
+  
+  .volunteer-info p {
+    color: #555;
+    line-height: 1.6;
+    font-size: 1.1rem;
+    max-width: 1000px;
+    margin: 0 auto 1rem auto; /* center text block inside */
+    text-align: center;
+  }
+  
+/* Center the form section */
+.volunteer-form {
+    background-color: #eef2f3;
+    padding: 2rem;
+    border-radius: 8px;
+    max-width: 600px;
+    margin: 0 auto; /* Horizontally center */
+    text-align: left;
+    font-family: 'Poppins', sans-serif; /* Change to desired font */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Optional: Add styling to the heading */
+  .volunteer-form h3 {
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    text-align: center; /* Center the heading text */
+    font-weight: 600;
+    font-size: 1.8rem;
+  }
+  
+  
+  .form-group {
+    margin-bottom: 1.2rem;
+  }
+  
+  .form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+  }
+  
+  .form-group input,
+  .form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+  }
+  
+  button[type="submit"] {
+    background-color: #27ae60;
+    color: #fff;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button[type="submit"]:hover {
+    background-color: #219150;
+  }
+  

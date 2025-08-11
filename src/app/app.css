@@ -1,0 +1,27 @@
+/* Ensure layout stretches to full height */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+/* Flex container for layout */
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Make main grow and push footer to the bottom */
+main {
+  flex: 1;
+}
+
+/* Your required overrides */
+body, main {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+.navbar {
+  margin-bottom: 0 !important;
+}

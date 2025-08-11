@@ -1,0 +1,308 @@
+:root {
+  --primary-color: #ff4b5c; /* Main brand red/pink */
+  --primary-hover: #e43e50;
+  --secondary-color: #0066cc; /* Accent blue */
+  --success-color: #28a745;
+  --light-bg: #f8f9fa;
+  --dark-bg: #222;
+  --text-dark: #333;
+  --text-light: #fff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  padding-top: 40px !important; /* reduce top space */
+  padding-bottom: 40px !important; /* reduce bottom space */
+}
+
+/* Hero Section */
+.hero-section {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+  height: 100vh;
+  background: url('/assets/home-bg.jpg') center center / cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  color: var(--text-light);
+  position: relative;
+}
+
+.hero-section h1 {
+  font-weight: 800;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.hero-section p {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 1.2rem;
+}
+
+/* Buttons */
+.btn-custom {
+  background-color: var(--primary-color);
+  color: var(--text-light);
+  border-radius: 50px;
+  padding: 12px 25px;
+  font-weight: bold;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Donate Button (Floating) */
+.donate-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--primary-color);
+  color: rgb(225, 76, 76);
+  padding: 12px 20px;
+  border-radius: 50px;
+  font-weight: bold;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  text-decoration: none;
+  z-index: 1000;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.donate-btn:hover {
+  background: var(--primary-hover);
+  transform: scale(1.05);
+}
+
+/* Cards */
+.custom-card {
+  border: none;
+  border-radius: 15px;
+  padding-top: 60px;
+  position: relative;
+  transition: all 0.3s ease;
+  background: var(--light-bg);
+}
+
+.custom-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.icon-circle {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.stagger-1 { margin-top: 0; }
+.stagger-2 { margin-top: 40px; }
+.stagger-3 { margin-top: 80px; }
+
+/* Divider */
+.custom-divider {
+  height: 50px;
+  background: linear-gradient(to right, transparent, #ddd, transparent);
+  margin: 0;
+}
+
+/* Counter Numbers */
+.counter {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+/* Testimonial Carousel */
+.carousel-item p {
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+.carousel-item small {
+  display: block;
+  margin-top: 8px;
+  color: var(--text-dark);
+}
+
+.video-section {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: var(--text-light);
+  padding: 60px 0;
+  text-align: center;
+}
+
+.video-section h2 {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.video-section p {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  color: rgba(12, 10, 10, 0.9); /* softer white for readability */
+}
+
+.video-section .ratio {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+/* Modern Stats Section */
+.stats-section {
+  background: linear-gradient(135deg, var(--light-bg), #000000);
+  padding: 80px 0;
+}
+
+.stats-section .stat-card {
+  background: #6f6e6e;
+  border-radius: 15px;
+  padding: 30px 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stats-section .stat-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Counter Number Style */
+.stats-section .counter {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #fcfcfc; /* Changed from --primary-color for visual variation */
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+/* Description Text */
+.stats-section p {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #fffdfd; /* More neutral and modern than var(--text-dark) */
+  margin: 0;
+}
+
+/* Optional number animation effect */
+@keyframes countUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.stats-section .counter {
+  animation: countUp 0.6s ease-out forwards;
+}
+
+
+/* Event Cards (Upcoming Events Section) */
+.event-card {
+  border: none;
+  border-radius: 15px;
+  background: var(--light-bg);
+  padding: 40px 20px 30px;
+  text-align: center;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Icon Circle for Events */
+.event-card .icon-circle {
+  background: var(--light-bg);
+  color: var(--primary-color);
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  margin: 0 auto 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Call-to-action Buttons */
+.btn-outline-primary,
+.btn-outline-success,
+.btn-outline-warning {
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-color);
+  color: var(--text-light);
+}
+
+.btn-outline-success:hover {
+  background-color: var(--success-color);
+  color: var(--text-light);
+}
+
+.btn-outline-warning:hover {
+  background-color: #ffc107;
+  color: var(--text-dark);
+}
+
+/* Hover Shadow Animation */
+.hover-shadow:hover {
+  box-shadow: 0 10px 25px rgba(242, 172, 111, 0.15) !important;
+  transform: translateY(-4px);
+}
+
+/* Modern Testimonial Section */
+.testimonial-section {
+  background: linear-gradient(135deg, var(--light-bg), #ffffff);
+}
+
+.testimonial-card {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 15px;
+  max-width: 700px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.testimonial-card p {
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--text-dark);
+}
+
+.testimonial-card small {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+  color: var(--primary-color);
+}
+
